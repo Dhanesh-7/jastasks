@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 20px;
+        }
+        .gallery{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 15px;
+            border: 1px solid black;
+            border-radius: 50px;
+            align-items: center;
+        }
+        .gallery img{
+            width: 70%;
+            height: 50%;
+            align-items: center;
+        }
+        h1 , p{
+            text-align: center;
+            background-color: rgba(153, 255, 0, 0.219);
+            border-radius: 50px;
+
+        }
+        #h11{
+            background-color: rgba(238, 130, 238, 0.281);
+            border-radius: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div id="h11">
+    <h1>Image gallery</h1>
+    <div class="gallery">
+        <div>
+            <img src="rr.avif" alt="">
+            <p>img 1</p>
+        </div>
+        <div>
+            <img src="rr.avif" alt="">
+            <p>img 2</p>
+        </div>
+        <div>
+            <img src="rr.avif" alt="">
+            <p>img 3</p>
+        </div>
+        <div>
+            <img src="rr.avif" alt="">
+            <p>img 4</p>
+        </div>
+        <div>
+            <img src="rr.avif" alt="">
+            <p>img 5</p>
+        </div>
+        <div>
+            <img src="rr.avif" alt="">
+            <p>img 6</p>
+        </div>
+        
+    </div>
+    </div>
+</body>
+</html>
